@@ -42,8 +42,8 @@
                             </td>
                             <td class="col-title col-title-js-pending">
                                 {% if puzzle.is_meta %}<strong>{% endif %}
-                                    <a href="../../puzzle/{{ puzzle.slug | urlencode }}/index.html">{{ puzzle.name }}</a>
-                                    {% if puzzle.is_meta %}</strong>{% endif %}
+                                <a href="../../puzzle/{{ puzzle.slug | urlencode }}/index.html">{{ puzzle.name }}</a>
+                                {% if puzzle.is_meta %}</strong>{% endif %}
                             </td>
                             <td class="col-answer"
                                 data-answer="{{ puzzle.answer }}"

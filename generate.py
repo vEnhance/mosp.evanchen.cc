@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Static site generator for the MOSP archival site.
 

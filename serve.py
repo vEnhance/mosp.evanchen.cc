@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Serve the generated site/ directory on localhost for testing.
 
@@ -72,7 +71,7 @@ if not args.no_reload:
 
     def _run_command(key: str, cmd: list[str], label: str) -> None:
         print(f"\n[reload] {label}...")
-        result = subprocess.run(cmd, cwd=ROOT)
+        result = subprocess.run(cmd, cwd=ROOT, check=False)
         if result.returncode == 0:
             print(f"[reload] {label} done.")
         else:
