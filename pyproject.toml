@@ -3,7 +3,7 @@ name = "mosp.evanchen.cc"
 version = "1.0"
 description = "Static archive of MOSP puzzle hunt"
 readme = "README.md"
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.13,<4.0"
 authors = [{ name = "Evan Chen", email = "evan@evanchen.cc" }]
 license = "MIT"
 urls = { repository = "https://github.com/vEnhance/mosp.evanchen.cc" }
@@ -21,10 +21,7 @@ ignore-words-list="GUD,Ans"
 
 [dependency-groups]
 dev = [
-    "codespell>=2.4.2",
-    "djlint>=1.36.4",
     "prek>=0.4.1",
-    "ruff>=0.15.13",
     "ty>=0.0.38",
     "watchdog>=6.0.0",
 ]
