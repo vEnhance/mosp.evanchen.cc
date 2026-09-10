@@ -2,7 +2,7 @@
 During the actual 2021 hunt,
 solvers had to dial into real Zoom meetings.
 An archival adaptation is available at the
-**[Zoom client simulator](../../mock/zoom-client.html)**.
+**[Zoom client simulator](/mock/zoom-client.html)**.
 </p>
 
 You find the following email from Steve.
