@@ -30,8 +30,10 @@
             {% endset %}
             <a class="chapter-card-art" href="{{ card_href | trim }}">
                 {% if round.thumbnail_path %}
-                    <div class="chapter-thumb"
-                         style="background-image: url('../../static/{{ round.thumbnail_path }}')"></div>
+                    <img class="chapter-thumb"
+                         src="../../static/{{ round.thumbnail_path }}"
+                         alt=""
+                         loading="lazy" />
                 {% else %}
                     <div class="chapter-thumb chapter-thumb-fallback"></div>
                 {% endif %}

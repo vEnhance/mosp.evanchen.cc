@@ -14,8 +14,10 @@
             <a class="volume-card"
                href="/vol/{{ hunt.volume_number | urlencode }}/index.html">
                 {% if hunt.thumbnail_path %}
-                    <div class="volume-thumb"
-                         style="background-image: url('static/{{ hunt.thumbnail_path }}')"></div>
+                    <img class="volume-thumb"
+                         src="static/{{ hunt.thumbnail_path }}"
+                         alt=""
+                         loading="lazy" />
                 {% else %}
                     <div class="volume-thumb volume-thumb-fallback"></div>
                 {% endif %}
